@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4b5563"/>
+      <stop offset="100%" stop-color="#374151"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded square background in grey -->
+  <rect x="64" y="64" width="896" height="896" rx="200" fill="url(#bg)"/>
+  <!-- Calculator grid and symbols -->
+  <g transform="translate(160,160)">
+    <rect x="0" y="0" width="704" height="704" rx="64" fill="#000" opacity="0.08"/>
+    <!-- Symbols: + - × ÷ -->
+    <g fill="#f3f4f6" stroke="#f3f4f6" stroke-width="24" stroke-linecap="round">
+      <!-- plus -->
+      <line x1="208" y1="240" x2="336" y2="240"/>
+      <line x1="272" y1="176" x2="272" y2="304"/>
+      <!-- minus -->
+      <line x1="464" y1="240" x2="592" y2="240"/>
+      <!-- multiply (×) -->
+      <line x1="216" y1="496" x2="328" y2="608"/>
+      <line x1="328" y1="496" x2="216" y2="608"/>
+      <!-- divide (÷) -->
+      <circle cx="528" cy="464" r="16"/>
+      <line x1="464" y1="552" x2="592" y2="552"/>
+      <circle cx="528" cy="640" r="16"/>
+    </g>
+  </g>
+</svg>
+
+

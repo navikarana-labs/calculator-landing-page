@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calculator — No Ads, Ever</title>
+  <meta name="description" content="A clean, fast, privacy-friendly calculator. No ads, no tracking.">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <style>
+    :root{
+      --bg:#0b1224; --card:#121a31; --ink:#e6eefc; --muted:#9bb1d0;
+      --accent:#f59e0b; --ring:#22304f;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;
+         color:var(--ink);background:linear-gradient(180deg,#0b1224,#0e1630);}
+    .container{max-width:1080px;margin:0 auto;padding:0 20px}
+
+    /* Header */
+    .site-header{position:sticky;top:0;background:rgba(11,18,36,.7);backdrop-filter:blur(8px);
+                 border-bottom:1px solid var(--ring)}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+    .brand{display:flex;gap:10px;align-items:center}
+    .brand-icon{width:28px;height:28px;border-radius:6px}
+    .brand-name{font-weight:700;letter-spacing:.2px}
+    .site-header nav a{color:var(--muted);text-decoration:none;margin-left:16px}
+    .site-header nav a:hover{color:var(--ink)}
+
+    /* Hero */
+    .hero{padding:56px 0}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+    .hero-copy h1{font-size:40px;line-height:1.1;margin:0 0 10px}
+    .tagline{color:var(--muted);margin:0 0 18px}
+    .cta{display:flex;gap:12px;margin:12px 0 8px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 16px;
+         border-radius:10px;text-decoration:none;font-weight:600;border:1px solid transparent}
+    .btn[aria-disabled="true"]{opacity:.7;cursor:not-allowed}
+    .primary{background:var(--accent);color:#121212}
+    .secondary{background:#1c2746;border-color:#2a3656;color:var(--ink)}
+    .ghost{background:transparent;border-color:#2a3656;color:var(--ink)}
+    .bullets{list-style:none;padding:0;margin:14px 0 0}
+    .bullets li{color:var(--muted);margin:6px 0}
+    .hero-shot img{width:100%;border-radius:22px;border:1px solid var(--ring);
+                   box-shadow:0 12px 40px rgba(0,0,0,.35);}
+
+    /* Features */
+    .features{padding:40px 0}
+    .features h2,.screens h2{margin:0 0 18px}
+    .cards{display:grid;gap:16px;grid-template-columns:repeat(4,1fr)}
+    .card{background:var(--card);border:1px solid var(--ring);padding:18px;border-radius:14px;min-height:120px}
+    .card h3{margin:0 0 6px}
+
+    /* Screenshots */
+    .screens{padding:40px 0}
+    .gallery{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
+    .gallery img{
+      width:280px;max-width:100%;
+      border-radius:14px;border:1px solid var(--ring);
+      box-shadow:0 8px 30px rgba(0,0,0,.35)
+    }
+
+    /* CTA band */
+    .cta-band{padding:36px 0}
+    .band-grid{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .band-grid .right{display:flex;gap:12px}
+
+    /* Footer */
+    .site-footer{border-top:1px solid var(--ring);padding:18px 0;margin-top:20px}
+    .powered{display:block;text-align:center;margin-bottom:6px;color:var(--muted);font-size:14px}
+    .powered a{color:var(--muted);text-decoration:none}
+    .powered a:hover{color:var(--ink)}
+    .foot{display:flex;align-items:center;justify-content:space-between;color:var(--muted)}
+    .foot a{color:var(--muted);text-decoration:none}
+    .foot a:hover{color:var(--ink)}
+    #year{color:var(--ink)}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero-grid{grid-template-columns:1fr;gap:20px}
+      .cards{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width:560px){
+      .cards{grid-template-columns:1fr}
+      .hero-copy h1{font-size:32px}
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <div class="brand">
+        <img src="assets/icon.svg" alt="App icon" class="brand-icon" />
+        <span class="brand-name">Calculator</span>
+      </div>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#screens">Screenshots</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Calculator — No Ads. Ever.</h1>
+          <p class="tagline">
+            A clean, fast, and accurate calculator. Runs fully offline.
+            No ads, no analytics, no tracking—just calculations.
+          </p>
+
+          <div class="cta">
+            <a class="btn primary" href="https://www.indusappstore.com" target="_blank" title="Indus Appstore">Get it on Indus Appstore</a>
+            <a class="btn secondary" href="#screens">See screenshots</a>
+          </div>
+
+          <ul class="bullets">
+            <li>✅ Lightning fast & precise</li>
+            <li>✅ Gesture-friendly large buttons</li>
+            <li>✅ Always private & ad-free</li>
+          </ul>
+        </div>
+
+        <div class="hero-shot">
+          <img src="assets/screenshot1.png" alt="Calculator screenshot">
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="container">
+        <h2>Why you’ll like it</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>No Distractions</h3>
+            <p>No ads, popups, or trackers. Just math.</p>
+          </article>
+          <article class="card">
+            <h3>Beautiful, Readable UI</h3>
+            <p>Big display, big buttons, high contrast theme.</p>
+          </article>
+          <article class="card">
+            <h3>Works Offline</h3>
+            <p>Everything happens on your device—no network needed.</p>
+          </article>
+          <article class="card">
+            <h3>Essentials Only</h3>
+            <p>Percent, +/−, backspace, decimals—no clutter.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="screens" class="screens">
+      <div class="container">
+        <h2>Screenshots</h2>
+        <div class="gallery">
+          <img src="assets/screenshot2.png" alt="App screenshot 1">
+          <img src="assets/screenshot1.png" alt="App screenshot 2">
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container band-grid">
+        <div>
+          <h2>Download & relax — no ads, ever.</h2>
+          <p>Simple, private, and ready for everyday math.</p>
+        </div>
+        <div class="right">
+          <a class="btn primary" href="https://www.indusappstore.com" target="_blank">Get it on Indus Appstore</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="foot">
+        <span>© <span id="year"></span> <a href="https://navikarana.io" target="_blank">Navīkaraṇa Labs</a></span>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

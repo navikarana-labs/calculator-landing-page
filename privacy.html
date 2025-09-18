@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Policy — Calculator</title>
+  <meta name="description" content="Privacy Policy for Calculator — No Ads.">
+  <style>
+    :root{
+      --bg:#0b1224; --ink:#e6eefc; --muted:#9bb1d0; --ring:#22304f; --card:#121a31; --accent:#f59e0b;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#0b1224,#0e1630);color:var(--ink);
+         font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;}
+    .container{max-width:860px;margin:0 auto;padding:0 20px}
+    .top{position:sticky;top:0;background:rgba(11,18,36,.7);backdrop-filter:blur(8px);
+         border-bottom:1px solid var(--ring);padding:14px 0}
+    .row{display:flex;align-items:center;justify-content:space-between}
+    .brand{color:var(--ink);text-decoration:none;font-weight:700}
+    .brand:hover{opacity:.9}
+    .muted{color:var(--muted)}
+    .doc{padding:36px 0}
+    h1{margin:0 0 8px}
+    h2{margin:26px 0 8px}
+    p{margin:10px 0}
+    strong{color:#fff}
+    .small{color:var(--muted);font-size:13px}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{opacity:.9}
+    .foot{border-top:1px solid var(--ring);padding:18px 0;margin-top:20px}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="container row">
+      <a href="index.html" class="brand">← Calculator</a>
+      <span class="muted">Privacy Policy</span>
+    </div>
+  </header>
+
+  <main class="container doc">
+    <h1>Privacy Policy</h1>
+    <p><strong>Effective date:</strong> <span id="effectiveDate">2025-09-18</span></p>
+
+    <p><em>Calculator — No Ads</em> is built to respect your privacy. We do not collect,
+      store, share, or sell any personal data. All calculations happen locally on your device.</p>
+
+    <h2>Information We Collect</h2>
+    <p>We collect <strong>no personal information</strong>, analytics, or diagnostic data.</p>
+
+    <h2>Third-Party Services</h2>
+    <p>The app uses no third-party SDKs for ads, analytics, or tracking.</p>
+
+    <h2>Children’s Privacy</h2>
+    <p>The app is suitable for all ages. Because we do not collect data, there is no personal
+       information to manage or delete for children under applicable laws.</p>
+
+    <h2>Data Security</h2>
+    <p>Calculations are performed entirely on your device. No data is transmitted to any server.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>If we make material changes, we will update this page and the effective date above.</p>
+
+    <h2>Contact</h2>
+    <p>For questions about this policy, contact us at
+      <a href="mailto:support@navikarana.io">support@navikarana.io</a>.
+    </p>
+
+    <p class="small">Note: This page is provided for compliance and clarity. It does not constitute legal advice.</p>
+  </main>
+
+  <footer class="foot">
+    <div class="container row">
+      <span>© <span id="year"></span> <a href="https://navikarana.io" target="_blank">Navīkaraṇa Labs</a></span>
+      <a href="index.html">Back to App</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // If you prefer today as the effective date, uncomment:
+    // document.getElementById('effectiveDate').textContent = new Date().toISOString().slice(0,10);
+  </script>
+</body>
+</html>
